@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ready to Articles — онлайн-курс по артиклях англійської від Анастасії Краснопєвцевої. Рівні A1–B2, доступ назавжди, 1600 грн.">
+<meta property="og:title" content="Ready to Articles — курс по артиклях">
+<meta property="og:description" content="Система артиклів на автоматі. Рівні A1–B2. Доступ назавжди. 1600 грн.">
+<meta property="og:type" content="website">
+<title>Ready to Articles — курс по артиклях</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Geologica:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+:root {
+  --purple-50: #EEEDFE;
+  --purple-100: #CECBF6;
+  --purple-200: #AFA9EC;
+  --purple-600: #534AB7;
+  --purple-800: #3C3489;
+  --purple-900: #26215C;
+  --coral-50: #FAECE7;
+  --coral-100: #F5C4B3;
+  --coral-800: #712B13;
+  --coral-900: #4A1B0C;
+  --amber-600: #BA7517;
+  --red-text: #993C1D;
+  --bg: #fff;
+  --bg-secondary: #f7f6f2;
+  --text: #1a1a1a;
+  --text-secondary: #666;
+  --border: rgba(0,0,0,0.1);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Geologica', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.serif { font-family: 'Playfair Display', serif; }
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 0.5px solid var(--border);
+  padding: 0.75rem 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo { font-size: 15px; font-weight: 500; color: var(--purple-600); }
+.nav-logo em { font-family: 'Playfair Display', serif; font-style: italic; }
+.nav-cta {
+  background: var(--purple-600); color: #fff;
+  font-family: 'Geologica', sans-serif;
+  font-size: 13px; font-weight: 500;
+  padding: 8px 18px; border-radius: 20px;
+  border: none; cursor: pointer; text-decoration: none;
+  display: inline-block;
+}
+.nav-cta:hover { opacity: 0.88; }
+
+/* HERO */
+.hero {
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+  max-width: 600px; margin: 0 auto;
+}
+.badge {
+  display: inline-block;
+  background: var(--purple-50); color: var(--purple-800);
+  font-size: 12px; font-weight: 500;
+  padding: 4px 14px; border-radius: 20px;
+  margin-bottom: 1.25rem;
+}
+.hero h1 {
+  font-family: 'Geologica', sans-serif;
+  font-size: clamp(32px, 8vw, 46px);
+  font-weight: 500; line-height: 1.1;
+  margin-bottom: 0.25rem;
+}
+.hero h1 em {
+  font-family: 'Playfair Display', serif;
+  font-style: italic; color: var(--purple-600);
+}
+.hero p {
+  font-size: 16px; color: var(--text-secondary);
+  max-width: 420px; margin: 0.75rem auto 1.75rem;
+}
+.price-block {
+  display: flex; align-items: baseline;
+  gap: 10px; justify-content: center;
+  margin-bottom: 1.25rem;
+}
+.price-new { font-size: 34px; font-weight: 500; color: var(--purple-600); }
+.price-old { font-size: 18px; color: var(--text-secondary); text-decoration: line-through; }
+.seats { font-size: 13px; color: var(--red-text); margin-top: 0.75rem; font-weight: 500; }
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  background: var(--purple-600); color: #fff;
+  font-family: 'Geologica', sans-serif;
+  font-size: 16px; font-weight: 500;
+  padding: 14px 36px; border-radius: var(--radius-md);
+  border: none; cursor: pointer; text-decoration: none;
+  transition: opacity 0.15s, transform 0.1s;
+}
+.btn:hover { opacity: 0.88; }
+.btn:active { transform: scale(0.98); }
+.btn-sm {
+  display: inline-block;
+  background: var(--purple-600); color: #fff;
+  font-family: 'Geologica', sans-serif;
+  font-size: 14px; font-weight: 500;
+  padding: 11px 28px; border-radius: var(--radius-md);
+  border: none; cursor: pointer; text-decoration: none;
+  transition: opacity 0.15s;
+}
+.btn-sm:hover { opacity: 0.88; }
+.btn-outline {
+  display: inline-block;
+  background: transparent; color: var(--purple-600);
+  font-family: 'Geologica', sans-serif;
+  font-size: 15px; font-weight: 500;
+  padding: 12px 30px; border-radius: var(--radius-md);
+  border: 1.5px solid var(--purple-600);
+  cursor: pointer; text-decoration: none;
+  transition: background 0.15s;
+}
+.btn-outline:hover { background: var(--purple-50); }
+
+/* DIVIDER */
+hr { border: none; border-top: 0.5px solid var(--border); margin: 0 1.5rem; }
+
+/* SECTIONS */
+.section { padding: 2.5rem 1.5rem; max-width: 680px; margin: 0 auto; }
+.section-alt { padding: 2.5rem 1.5rem; background: var(--bg-secondary); }
+.section-alt-inner { max-width: 680px; margin: 0 auto; }
+.section-title { font-size: 20px; font-weight: 500; margin-bottom: 1.25rem; text-align: center; }
+.cta-center { text-align: center; margin-top: 1.5rem; }
+
+/* CTA STRIP */
+.cta-strip {
+  background: var(--purple-50);
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+.cta-strip p { font-size: 13px; color: var(--purple-800); margin-bottom: 0.75rem; }
+
+/* RESULTS GRID */
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.result-card {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+}
+.result-icon { font-size: 22px; color: var(--purple-600); margin-bottom: 8px; }
+.result-card p { font-size: 13px; line-height: 1.5; }
+
+/* LEVELS */
+.levels-block {
+  background: var(--purple-50);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+.levels-inner { max-width: 680px; margin: 0 auto; }
+.levels-block h2 { font-size: 20px; font-weight: 500; color: var(--purple-900); margin-bottom: 1rem; }
+.levels { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.level-tag {
+  background: #fff; color: var(--purple-600);
+  border: 0.5px solid var(--purple-200);
+  border-radius: 20px; font-size: 13px; padding: 5px 14px;
+}
+.levels-note { font-size: 13px; color: var(--purple-800); margin-top: 0.75rem; }
+
+/* MODULES */
+.module-list { display: flex; flex-direction: column; gap: 8px; }
+.module-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+}
+.module-num { font-size: 12px; font-weight: 500; color: var(--purple-600); min-width: 24px; margin-top: 2px; }
+.module-text { font-size: 14px; line-height: 1.4; }
+
+/* HOW */
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.how-card {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem; text-align: center;
+}
+.how-icon { font-size: 24px; color: var(--purple-600); margin-bottom: 8px; }
+.how-title { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+.how-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.4; }
+
+/* AUTHOR */
+.author-card {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+.author-top { display: flex; align-items: center; gap: 14px; margin-bottom: 1rem; }
+.author-avatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--purple-50);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 500; font-size: 16px; color: var(--purple-600);
+  flex-shrink: 0;
+}
+.author-name { font-size: 16px; font-weight: 500; }
+.author-sub { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+.author-quote {
+  border-left: 2px solid var(--purple-200);
+  padding-left: 12px; border-radius: 0;
+}
+.author-quote p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; font-style: italic; }
+.author-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px; margin-top: 1rem;
+}
+.fact-card { background: var(--bg-secondary); border-radius: var(--radius-sm); padding: 0.75rem 1rem; }
+.fact-icon { font-size: 18px; color: var(--purple-600); margin-bottom: 4px; }
+.fact-text { font-size: 12px; line-height: 1.4; }
+
+/* SCHOOL */
+.school-card {
+  background: var(--purple-50);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+}
+.school-name {
+  font-size: 15px; font-weight: 500; color: var(--purple-900);
+  margin-bottom: 0.5rem;
+  display: flex; align-items: center; gap: 8px;
+}
+.school-desc { font-size: 13px; color: var(--purple-800); line-height: 1.6; }
+.student-results { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.75rem; }
+.result-pill {
+  background: #fff; color: var(--purple-800);
+  border: 0.5px solid var(--purple-200);
+  border-radius: 20px; font-size: 12px; padding: 4px 12px;
+}
+
+/* REVIEWS */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+.review-card {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+}
+.review-stars { color: var(--amber-600); font-size: 13px; margin-bottom: 8px; }
+.review-text { font-size: 13px; line-height: 1.55; margin-bottom: 10px; font-style: italic; color: var(--text); }
+.review-author { display: flex; align-items: center; gap: 8px; }
+.review-avatar {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--purple-50);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 500; color: var(--purple-600); flex-shrink: 0;
+}
+.review-name { font-size: 12px; font-weight: 500; }
+.review-level { font-size: 11px; color: var(--text-secondary); }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 8px; }
+.faq-item {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+.faq-q {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1rem; cursor: pointer; gap: 10px;
+  list-style: none;
+}
+.faq-q span { font-size: 14px; font-weight: 500; }
+.faq-q i { font-size: 16px; color: var(--text-secondary); flex-shrink: 0; transition: transform 0.2s; }
+.faq-q.open i { transform: rotate(180deg); }
+.faq-a {
+  font-size: 13px; color: var(--text-secondary);
+  line-height: 1.6; padding: 0 1rem 0.9rem; display: none;
+}
+.faq-a.open { display: block; }
+
+/* BONUS */
+.bonus-inner {
+  background: var(--coral-50);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem; text-align: center;
+}
+.bonus-inner h3 { font-size: 15px; font-weight: 500; color: var(--coral-900); margin-bottom: 0.4rem; }
+.bonus-inner p { font-size: 13px; color: var(--coral-800); }
+
+/* TEST BLOCK */
+.test-block { background: var(--bg-secondary); padding: 2.5rem 1.5rem; text-align: center; }
+.test-inner { max-width: 680px; margin: 0 auto; }
+.test-block h2 { font-size: 20px; font-weight: 500; margin-bottom: 0.5rem; }
+.test-block p { font-size: 14px; color: var(--text-secondary); margin-bottom: 1.25rem; max-width: 400px; margin-left: auto; margin-right: auto; }
+
+/* FOOTER CTA */
+.footer-cta { padding: 3rem 1.5rem; text-align: center; }
+.footer-cta h2 { font-size: 22px; font-weight: 500; margin-bottom: 0.5rem; }
+.footer-cta p { font-size: 14px; color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+/* FOOTER */
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+  border-top: 0.5px solid var(--border);
+}
+
+@media (max-width: 480px) {
+  .hero { padding: 2.5rem 1.25rem 2rem; }
+  .section, .section-alt { padding: 2rem 1.25rem; }
+  .levels-block { padding: 2rem 1.25rem; }
+  .btn { width: 100%; text-align: center; }
+  .btn-sm { width: 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Ready to <em>Articles</em></div>
+  <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="nav-cta">Придбати — 1 600 ₴</a>
+</nav>
+
+<div class="hero">
+  <div class="badge">Онлайн-курс · доступ назавжди</div>
+  <h1>Ready to <em>Articles</em></h1>
+  <p>Система артиклів, яка вкладається в голові автоматично. Більше ніяких «а чи an» навмання</p>
+  <div class="price-block">
+    <span class="price-new">1 600 ₴</span>
+    <span class="price-old">2 200 ₴</span>
+  </div>
+  <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn">Придбати курс <i class="ti ti-arrow-right"></i></a>
+  <div class="seats"><i class="ti ti-flame"></i> Перші 15 місць за ранньою ціною</div>
+</div>
+
+<hr>
+
+<div class="section">
+  <h2 class="section-title">Що отримаєш після курсу</h2>
+  <div class="result-grid">
+    <div class="result-card">
+      <div class="result-icon"><i class="ti ti-bolt"></i></div>
+      <p>Система артиклів на автоматі — без роздумів</p>
+    </div>
+    <div class="result-card">
+      <div class="result-icon"><i class="ti ti-shield-check"></i></div>
+      <p>Впевненість у мовленні та письмі</p>
+    </div>
+    <div class="result-card">
+      <div class="result-icon"><i class="ti ti-key"></i></div>
+      <p>Лайфхаки — як обійти артикль у складних випадках</p>
+    </div>
+    <div class="result-card">
+      <div class="result-icon"><i class="ti ti-infinity"></i></div>
+      <p>Доступ до матеріалів назавжди</p>
+    </div>
+  </div>
+</div>
+
+<div class="cta-strip">
+  <p>Рання ціна 1 600 ₴ — лише перші 15 місць</p>
+  <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn-sm">Придбати курс <i class="ti ti-arrow-right"></i></a>
+</div>
+
+<div class="levels-block">
+  <div class="levels-inner">
+    <h2>Для кого цей курс?</h2>
+    <div class="levels">
+      <span class="level-tag">A1</span>
+      <span class="level-tag">A2</span>
+      <span class="level-tag">B1</span>
+      <span class="level-tag">B2</span>
+    </div>
+    <p class="levels-note">Підходить усім, хто знає базу, але артиклі досі ставлять у глухий кут</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Програма курсу</h2>
+  <div class="module-list">
+    <div class="module-item"><span class="module-num">01</span><span class="module-text">A / An — неозначений артикль: коли і чому</span></div>
+    <div class="module-item"><span class="module-num">02</span><span class="module-text">Нульовий артикль — де артикль зникає і як не загубитись</span></div>
+    <div class="module-item"><span class="module-num">03</span><span class="module-text">The — означений артикль: логіка, правила, виключення</span></div>
+    <div class="module-item"><span class="module-num">04</span><span class="module-text">Вправи на всі артиклі — закріплюємо на практиці</span></div>
+    <div class="module-item"><span class="module-num">05</span><span class="module-text">Фінальний тест — перевіряємо результат</span></div>
+  </div>
+  <div class="cta-center">
+    <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn-sm">Придбати курс <i class="ti ti-arrow-right"></i></a>
+  </div>
+</div>
+
+<hr>
+
+<div class="section-alt">
+  <div class="section-alt-inner">
+    <h2 class="section-title">Де курс і як проходить навчання</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-icon"><i class="ti ti-device-laptop"></i></div>
+        <div class="how-title">Платформа Ready to</div>
+        <div class="how-desc">Доступ через особистий кабінет з будь-якого пристрою</div>
+      </div>
+      <div class="how-card">
+        <div class="how-icon"><i class="ti ti-file-text"></i></div>
+        <div class="how-title">Текстові матеріали</div>
+        <div class="how-desc">Чіткі пояснення правил у зручному форматі</div>
+      </div>
+      <div class="how-card">
+        <div class="how-icon"><i class="ti ti-checklist"></i></div>
+        <div class="how-title">Тести після кожної теми</div>
+        <div class="how-desc">Одразу перевіряєш себе і закріплюєш матеріал</div>
+      </div>
+      <div class="how-card">
+        <div class="how-icon"><i class="ti ti-clock"></i></div>
+        <div class="how-title">У своєму темпі</div>
+        <div class="how-desc">Навчайся коли зручно — доступ назавжди</div>
+      </div>
+    </div>
+    <div class="cta-center">
+      <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn-sm">Придбати курс <i class="ti ti-arrow-right"></i></a>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<div class="section">
+  <h2 class="section-title">Хто веде курс</h2>
+  <div class="author-card">
+    <div class="author-top">
+      <div class="author-avatar">АК</div>
+      <div>
+        <div class="author-name">Анастасія Краснопєвцева</div>
+        <div class="author-sub">Викладач англійської · засновниця Speaking Club</div>
+      </div>
+    </div>
+    <div class="author-quote">
+      <p>Я навчаю англійській з 2010 року. За цей час зрозуміла одне: артиклі — не хаос. Це система, яку можна пояснити просто і назавжди.</p>
+    </div>
+    <div class="author-facts">
+      <div class="fact-card">
+        <div class="fact-icon"><i class="ti ti-calendar"></i></div>
+        <div class="fact-text">15+ років досвіду викладання</div>
+      </div>
+      <div class="fact-card">
+        <div class="fact-icon"><i class="ti ti-microphone"></i></div>
+        <div class="fact-text">Фокус на розмовній практиці</div>
+      </div>
+      <div class="fact-card">
+        <div class="fact-icon"><i class="ti ti-world"></i></div>
+        <div class="fact-text">Учні говорять і подорожують без стресу</div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="school-card">
+    <div class="school-name"><i class="ti ti-building" style="font-size:18px"></i> Speaking Club</div>
+    <div class="school-desc">Школа, де головне — говорити, а не зубрити правила. Наш фокус — розмовна практика, яка дає реальний результат у реальному житті.</div>
+    <div class="student-results">
+      <span class="result-pill"><i class="ti ti-plane" style="font-size:12px"></i> Їдуть по всьому світу</span>
+      <span class="result-pill"><i class="ti ti-briefcase" style="font-size:12px"></i> Отримують нові посади</span>
+      <span class="result-pill"><i class="ti ti-message-circle" style="font-size:12px"></i> Нарешті починають говорити</span>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<div class="section-alt">
+  <div class="section-alt-inner">
+    <h2 class="section-title">Що кажуть учні</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="review-text">«Нарешті зрозуміла логіку артиклів! Раніше ставила їх навмання, тепер відчуваю різницю одразу. Курс компактний, але дуже чіткий.»</div>
+        <div class="review-author">
+          <div class="review-avatar">МК</div>
+          <div><div class="review-name">Марія К.</div><div class="review-level">рівень B1</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="review-text">«Вчу англійську вже кілька років, але артиклі завжди були моїм болем. Після курсу відчуваю, що нарешті "клацнуло". Дякую Анастасії!»</div>
+        <div class="review-author">
+          <div class="review-avatar">ОЛ</div>
+          <div><div class="review-name">Олег Л.</div><div class="review-level">рівень A2</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="review-text">«Зручний формат — читаєш, одразу тестуєшся. Пройшла за два вечори. Лайфхаки із артиклями — просто золото.»</div>
+        <div class="review-author">
+          <div class="review-avatar">ІВ</div>
+          <div><div class="review-name">Ірина В.</div><div class="review-level">рівень B2</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="cta-center">
+      <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn-sm">Придбати курс <i class="ti ti-arrow-right"></i></a>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<div class="section">
+  <h2 class="section-title">Поширені питання</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Чи підійде курс, якщо я починаю з нуля?</span><i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Курс розрахований на рівні A1–B2. Якщо ти зовсім початківець, спочатку краще пройти базовий курс граматики, а потім повернутись до артиклів.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Скільки часу займає курс?</span><i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Курс можна пройти за 2–3 вечори. Але доступ у тебе назавжди — повертайся і повторюй у будь-який момент.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Де знаходиться курс після оплати?</span><i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Після оплати через WayForPay ти отримаєш доступ до платформи Ready to. Всі матеріали та тести — в особистому кабінеті.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Чи є зворотний зв'язок від викладача?</span><i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Курс самостійний — ти вчишся у своєму темпі. Якщо виникнуть питання, завжди можна написати в директ Instagram.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Що таке рання ціна і скільки вона діє?</span><i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Перші 15 учасників отримують курс за 1 600 ₴ замість 2 200 ₴. Після заповнення місць ціна повертається до звичайної.</div>
+    </div>
+  </div>
+  <div class="cta-center">
+    <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn-sm">Придбати курс <i class="ti ti-arrow-right"></i></a>
+  </div>
+</div>
+
+<div class="section-alt">
+  <div class="section-alt-inner" style="text-align:center;">
+    <div class="bonus-inner">
+      <h3><i class="ti ti-gift"></i> Рання ціна — для перших 15</h3>
+      <p>1 600 ₴ замість 2 200 ₴. Збережи 600 грн. Оплата через WayForPay.</p>
+    </div>
+  </div>
+</div>
+
+<div class="test-block">
+  <div class="test-inner">
+    <h2>Не знаєш свій рівень?</h2>
+    <p>Пройди безкоштовний тест і дізнайся, з якого місця починати</p>
+    <a href="https://peach-jemmie-86.tiiny.site/?mode=suggestions" class="btn-outline">Пройти тест на рівень <i class="ti ti-external-link"></i></a>
+  </div>
+</div>
+
+<div class="footer-cta">
+  <h2>Готова розібратись з артиклями?</h2>
+  <p>Оплачуй і отримуй доступ одразу</p>
+  <a href="https://secure.wayforpay.com/payment/se747a9ed42c6" class="btn">Придбати курс <i class="ti ti-arrow-right"></i></a>
+  <div class="seats" style="margin-top:0.75rem;"><i class="ti ti-flame"></i> Перші 15 місць за ранньою ціною 1 600 ₴</div>
+</div>
+
+<footer>
+  © 2025 Speaking Club · Анастасія Краснопєвцева
+</footer>
+
+<script>
+function toggleFaq(el) {
+  const answer = el.nextElementSibling;
+  const isOpen = answer.classList.contains('open');
+  document.querySelectorAll('.faq-a.open').forEach(a => a.classList.remove('open'));
+  document.querySelectorAll('.faq-q.open').forEach(q => q.classList.remove('open'));
+  if (!isOpen) { answer.classList.add('open'); el.classList.add('open'); }
+}
+</script>
+</body>
+</html>
